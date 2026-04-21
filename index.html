@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Health Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Smart Health Calculator</h1>
+
+  <!-- INPUTS -->
+  <input type="number" id="age" placeholder="Enter Age">
+  <input type="number" id="height" placeholder="Height (cm)">
+  <input type="number" id="weight" placeholder="Weight (kg)">
+
+  <p id="idealInfo">Enter height to see ideal weight</p>
+
+  <button id="calcBtn">Calculate</button>
+  <button id="clearBtn">Clear</button>
+
+  <!-- RESULT -->
+  <div id="result"></div>
+
+  <!-- PROGRESS BAR -->
+  <div class="progress">
+    <div id="bar"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
